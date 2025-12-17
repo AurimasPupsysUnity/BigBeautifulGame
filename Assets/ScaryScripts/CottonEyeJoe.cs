@@ -12,7 +12,7 @@ public class CottonEyeJoe : MonoBehaviour
 
     [Header("Look Settings")]
     [SerializeField] private Transform playerCamera;
-    [SerializField] private float mouseSensitivity = 2.0f;
+    [SerializeField] private float mouseSensitivity = 2.0f;
     [SerializeField] private float upLookLimit = -80.0f;
     [SerializeField] private float downLookLimit = 80.0f;
 
@@ -48,7 +48,7 @@ public class CottonEyeJoe : MonoBehaviour
         ApplyGravity();
     }
 
-    private void HandleGroundedState()
+    private virtual void HandleGroundedState()
     {
         isGrounded = controller.isGrounded;
         if (isGrounded && velocity.y < 0)
