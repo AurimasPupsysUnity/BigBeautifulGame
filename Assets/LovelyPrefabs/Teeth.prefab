@@ -693,6 +693,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2190340486201892284}
+  - component: {fileID: 7931264371826603073}
   m_Layer: 0
   m_Name: Teeth
   m_TagString: Untagged
@@ -724,6 +725,21 @@ Transform:
   - {fileID: 3333143729456925730}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!114 &7931264371826603073
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6309545201566086115}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c23db200ae614b76b45e127a890cdcf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OmNomNomNom
+  amplitude: 0.5
+  frequency: 11
+  offset: 90
 --- !u!1 &6933036906892538296
 GameObject:
   m_ObjectHideFlags: 0
