@@ -7,7 +7,8 @@ public class DaBomb : MonoBehaviour
     void Start()
     {
         // Utils.ForceCrash(ForcedCrashCategory.FatalError);
-        Debug.LogWarning("Utils.ForceCrash(ForcedCrashCategory.AccessViolation);");
+        // Debug.LogWarning("Utils.ForceCrash(ForcedCrashCategory.AccessViolation);");
+        Debug.Log("tick tick tick");
     }
 
     // Update is called once per frame
