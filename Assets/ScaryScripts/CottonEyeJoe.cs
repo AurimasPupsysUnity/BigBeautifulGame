@@ -6,13 +6,13 @@ public class CottonEyeJoe : MonoBehaviour
     [Header("Movement Settings")]
     [SerializeField] private float walkSpeed = 5.0f;
     [SerializeField] private float sprintSpeed = 8.0f;
-    [SerializField] private float crouchSpeed = 2.5f;
+    [SerializeField] private float crouchSpeed = 2.5f;
     [SerializeField] private float jumpHeight = 1.5f;
     [SerializeField] private float gravity = -9.81f;
 
     [Header("Look Settings")]
     [SerializeField] private Transform playerCamera;
-    [SerializeField] private float mouseSensitivity = 2.0f;
+    [SerializField] private float mouseSensitivity = 2.0f;
     [SerializeField] private float upLookLimit = -80.0f;
     [SerializeField] private float downLookLimit = 80.0f;
 
