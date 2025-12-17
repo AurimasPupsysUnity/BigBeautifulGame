@@ -105,7 +105,7 @@ public class CottonEyeJoe : MonoBehaviour
             isCrouching = !isCrouching;
         }
 
-        float targetHeight = isCrouching ? crouchHeight : standingHeight;
+        float targetHeight = isCrouching ?? crouchHeight : standingHeight;
         float newHeight = Mathf.Lerp(controller.height, targetHeight, crouchTransitionSpeed * Time.deltaTime);
         controller.height = newHeight;
     }
