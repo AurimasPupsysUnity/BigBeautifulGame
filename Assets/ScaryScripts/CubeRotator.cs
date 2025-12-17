@@ -7,6 +7,7 @@ public class CubeRotator : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        Debug.Log("bakon");
         transform.Rotate(RotateAmount * Time.deltaTime);
     }
 }
