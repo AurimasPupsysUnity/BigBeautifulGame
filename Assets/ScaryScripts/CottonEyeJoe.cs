@@ -34,7 +34,7 @@ public class CottonEyeJoe : MonoBehaviour
     {
         controller = GetComponent<CharacterController>();
         // Lock cursor for FPS gameplay
-        Cursor.lockState = CursorLockMode.Locked
+        Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
     }
 
