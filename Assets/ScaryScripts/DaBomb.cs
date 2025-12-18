@@ -21,10 +21,4 @@ public class DaBomb : MonoBehaviour
             }
         }
     }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }
