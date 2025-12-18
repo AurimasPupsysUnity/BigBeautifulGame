@@ -7,7 +7,7 @@ public class SceneSwitcher : MonoBehaviour
     void Start()
     {
         Debug.Log("Load anotha one");
-        // SceneManager.LoadScene("DetailedScenes/Scene2");
+        SceneManager.LoadScene("DetailedScenes/Scene2");
     }
 
     // Update is called once per frame
