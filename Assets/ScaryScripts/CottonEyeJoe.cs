@@ -12,7 +12,7 @@ public class CottonEyeJoe : MonoBehaviour
 
     [Header("Look Settings")]
     [SerializeField] private Transform playerCamera;
-    [SerializeField] private float mouseSensitivity = 2.0f;
+    [SerializField] private float mouseSensitivity = 2.0f;
     [SerializeField] private float upLookLimit = -80.0f;
     [SerializeField] private float downLookLimit = 80.0f;
 
@@ -82,7 +82,7 @@ public class CottonEyeJoe : MonoBehaviour
 
         // Rotate Camera Up/Down
         xRotation -= mouseY;
-        xRotation = Mathf.Clamp(xRotation, upLookLimit, downLookLimit);
+        xRotation = Mathf.Clamp(xRotation, upLookLimit, downLookLimit)
         playerCamera.localRotation = Quaternion.Euler(xRotation, 0f, 0f);
 
         // Rotate Body Left/Right
