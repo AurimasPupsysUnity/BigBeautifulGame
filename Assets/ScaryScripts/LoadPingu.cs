@@ -5,7 +5,7 @@ public class LoadPingu : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Debug.LogError("Did it crash yet?");
+        Debug.Log("Scene did not crash");
     }
 
     // Update is called once per frame
